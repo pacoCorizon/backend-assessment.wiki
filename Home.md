@@ -1,6 +1,6 @@
 ### Goals
 
-The goal of this wiki is document and explain the different areas related to Backend Assessment app.
+The goal of this wiki is to document and explain the different areas related to Backend Assessment app.
 
 Basically, we would like to take a flexible and scalable approach which is independ of the concrete implementation. This strategy will make the project feasible and progressively will increase the complexity and enhance the functionalities.
 
