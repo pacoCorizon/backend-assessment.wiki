@@ -10,6 +10,15 @@ We also would like to propose new requirements which may fit in this architectur
 
 ![hexagonal-architecture-backend-assessment drawio](https://github.com/pacoCorizon/backend-assessment/assets/161894842/b551f5dd-5019-409b-a97e-c2136f9b12ef)
 
+# Build and Run
+from a script run-server.sh
+
+from command line 
+
+`mvn clean install && java  -Dspring.profiles.active=rest-adapter,customer-calculator-adapter -jar core/ta`
+`rget/backend-assessment-core-1.0.0-SNAPSHOT.jar`
+
+
 # Sanity check
 Using actuator:
 http://localhost:8080/actuator
