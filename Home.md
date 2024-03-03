@@ -15,8 +15,7 @@ from a script run-server.sh
 
 from command line 
 
-`mvn clean install && java  -Dspring.profiles.active=rest-adapter,customer-calculator-adapter -jar core/ta`
-`rget/backend-assessment-core-1.0.0-SNAPSHOT.jar`
+`mvn clean install && java  -Dspring.profiles.active=rest-adapter,customer-calculator-adapter -jar core/target/backend-assessment-core-1.0.0-SNAPSHOT.jar`
 
 
 # Sanity check
