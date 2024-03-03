@@ -1,4 +1,4 @@
-### Goals
+# Goals
 
 The goal of this wiki is to document and explain the different areas related to Backend Assessment app.
 
@@ -9,6 +9,15 @@ We propose to put in place a hexagonal architeture in order to have capabilities
 We also would like to propose new requirements which may fit in this architecture and the business market of the potentional customer like data analysis and monitoring. 
 
 ![hexagonal-architecture-backend-assessment drawio](https://github.com/pacoCorizon/backend-assessment/assets/161894842/b551f5dd-5019-409b-a97e-c2136f9b12ef)
+
+# Sanity check
+Using actuator:
+http://localhost:8080/actuator
+
+# Testing 
+
+Using Swagger:
+http://localhost:8080/swagger-ui/index.html
 
 
 Reference
